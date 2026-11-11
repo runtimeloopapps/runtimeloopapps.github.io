@@ -28,7 +28,7 @@ There is no build step, package manager, linter or test suite. Every page is han
 
 This repo is cloned beside the app at `../hatekhori/` (a separate repo; never merge the two). The Hatekhori card and `hatekhori/privacy-policy.html` state facts about the app, and Google Play's reviewers check the policy against it:
 
-- Card: 50 Bangla letters and English A to Z, three short letter games, ages 3 to 6, works fully offline, no ads, no purchases, collects no data, the Play link (`com.runtimeloop.hatekhori`).
+- Card: 50 Bangla letters and English A to Z, numbers 1 to 100, ten short games including a first counting game, ages 3 to 6, works fully offline, no ads, no purchases, collects no data, the Play link (`com.runtimeloop.hatekhori`).
 - Policy: no networking code and no permissions, the `<queries>` explanation, the Parent Zone links behind a parental gate, "Reset progress", what progress is stored, the contact email and package name.
 
 If an app change (new letters, games or features, a permission or dependency, stored data, ads or purchases, age range, email) makes any of this untrue, tell the owner first and name the text affected. Then update the app and this site together, bump the policy's "Last updated" date, and keep `../hatekhori/store/privacy/index.html` identical to the live policy. Push only when the owner says so.
