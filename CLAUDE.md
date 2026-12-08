@@ -11,7 +11,7 @@ There is no build step, package manager, linter or test suite. Every page is han
 ## Structure
 
 - `index.html` is the whole studio site on one page (design "D", chosen 2026-12-09). Order: sticky top bar, hero, `#games` heading, then one full-width `<section class="band <app>" id="<app>">` per app in its own colours (text and phone pictures swap sides: `.band.reverse`), `#videos` (trailers; YouTube loads only after a tap, via `youtube-nocookie.com`), `#follow` (6 social accounts, all `runtimeloopapps`), `#about` (three promises), `#test` (tester sign-up by email), `#contact`, footer with all privacy links. JavaScript: footer year and `loadVideo()`.
-- `mockups/` keeps the four design drafts (A, B, C, D) the owner chose from, with their own images in `mockups/assets/`. They are `noindex`. Keep them unless the owner says otherwise.
+- No design drafts here: this repo is PUBLIC. The website mockups (A, B, C, D) are kept in the private repo `runtimeloop-studio`, folder `website/studio_website_mockups/` (owner, 2026-12-09). Put future drafts there too, never in this repo.
 - `assets/apps/` holds the app icons, screenshots and trailer pictures used on the home page (copies from each app's repo, resized for the web).
 - `hatekhori/index.html`, `firefly-sort/index.html` and `arrow-puzzle/index.html` are meta-refresh redirects to `../#<app>`. The app's section on the homepage is its real landing page.
 - `hatekhori/privacy-policy.html` is the privacy policy the Google Play listing links to (package `com.runtimeloop.hatekhori`). Its URL must not change. It is standalone, with its own inline styles and a dark-mode palette, and it has a "Last updated" date that should be bumped whenever its content changes.
